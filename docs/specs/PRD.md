@@ -33,7 +33,7 @@ This is a problem hypothesis, not yet validated by the required 15 interviews. R
 ### Operational stakeholder
 - University or student-affairs representatives, if the university participates in content governance.
 
-Initial launch scope is one university / one campus. Multi-university support is out of scope for the first release.
+Initial launch environment: **Suleyman Demirel University (SDU), Kazakhstan**. The first validation cohort and pilot should focus on SDU students and relevant student organizers. Confirm the exact campus/community channels and student eligibility during discovery. Multi-university support is out of scope for the first release.
 
 ## 4. User problems and jobs to be done
 
@@ -205,7 +205,7 @@ Set numeric targets after interviews and initial pilot data.
 5. Update the primary problem, target segment, P0/P1 scope, and demo workflow based on observed evidence.
 
 ## 14. Open decisions
-- Which university and campus are the initial launch environment?
+- Which SDU student segments and campus communities should be recruited first?
 - Is student email / university identity verification required?
 - Who can publish events and clubs?
 - Is the Community Feed truly necessary for the first release?
